@@ -232,6 +232,22 @@ The transformations address several common data quality challenges:
 
 Additional automated validation checks can be implemented to verify uniqueness, referential integrity, null values, and business rules.
 
+
+
+The project includes automated SQL-based quality checks
+for the Silver and Gold layers.
+
+The tests validate:
+- Duplicate records
+- NULL values
+- Invalid sales values
+- Missing product information
+
+Each test returns a standardized status:
+- PASS: No data quality issues detected.
+- FAIL: Data quality issues detected.
+
+Results are displayed in SQL Server Management Studio.
 ## Technologies
 
 | Technology             | Purpose                                |
